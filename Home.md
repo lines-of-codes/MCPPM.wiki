@@ -19,3 +19,9 @@ You can support us through ko-fi.
 Or
 
 https://ko-fi.com/sugokf
+
+## I'm scared of malware. How can I make sure that the file is safe?
+
+If you scared that our software has malware, Just download the source code and check the `MCPPM.bat` file.
+
+It's an uncompiled version of this software. You can also run it straight away.
